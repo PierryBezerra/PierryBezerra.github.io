@@ -1,11 +1,19 @@
->Projeto do site
-> home: intro
-> sobre: detalhes
-> projetos: seus projetos
-> contato: forma de contato (formulario)
+SITE PESSOAL — PIERRY.ENG
+Versão 2026 — redesign profissional responsivo.
 
-index.html
-sobre.html
-projeto.html
-contato.html
-style.css
+Páginas:
+- index.html — posicionamento, métricas e atuação
+- sobre.html — perfil, formação e competências
+- contato.html — trajetória profissional
+- projetos.html — resultados e conquistas
+
+Destaques incorporados:
+- Conclusão de Engenharia de Segurança do Trabalho em 2026.
+- Curso de 200 horas de Eletricista de Energias Renováveis ministrado para o Governo do Estado da Paraíba.
+- Elaboração e aprovação de custos para correções relacionadas à CPRB/reoneração da folha na ENEL Ceará e CEMIG, com confirmação das correções pelas contratantes.
+- Negociações anuais superiores a R$ 500 milhões.
+- Recuperação de receitas superior a R$ 30 milhões.
+- Acompanhamento de faturamento superior a R$ 20 milhões/mês.
+- Iniciativas e premiações de inovação no setor elétrico.
+
+Observação: o endereço de LinkedIn permanece como canal profissional principal.

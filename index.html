@@ -1,109 +1,82 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sua empresa nas mãos certas</title>
-  <link rel="stylesheet" href="styles.css">
-    <style>
-    .lang-selector {
-      position: absolute;
-      top: 15px;
-      right: 30px;
-    }
-
-    select {
-      padding: 5px 8px;
-      border-radius: 8px;
-      border: 1px solid #ccc;
-      font-weight: bold;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfólio profissional de Cicero Pierry Bezerra dos Santos, MSc — Engenharia Elétrica, Energia, Operações, Contratos, Planejamento e Segurança do Trabalho.">
+<title>Cicero Pierry | Engenharia, Energia e Gestão</title>
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-  <header>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span><span>PIERRY<span class="brand-light">.ENG</span></span></a>
     <nav>
-      <ul>
-        <li><a href="index.html" data-key="menuHome">Home</a></li>
-        <li><a href="sobre.html" data-key="menuSobre">Sobre</a></li>
-        <li><a href="contato.html" data-key="menuExp">Experiências</a></li>
-        <li><a href="projetos.html" data-key="menuProj">Projetos</a></li>
-      </ul>
+      <a class="active" href="index.html" data-pt="Início" data-en="Home">Início</a>
+      <a href="sobre.html" data-pt="Perfil" data-en="Profile">Perfil</a>
+      <a href="contato.html" data-pt="Experiência" data-en="Experience">Experiência</a>
+      <a href="projetos.html" data-pt="Resultados" data-en="Results">Resultados</a>
     </nav>
+    <button class="lang-btn" id="langBtn" aria-label="Alterar idioma">EN</button>
+  </div>
+</header>
 
-    <!-- 🔽 Seletor de idioma -->
-    <div  class="lang-selector">
-      <select id="idioma">
-        <option value="pt">🇧🇷 Português</option>
-        <option value="en">🇺🇸 English</option>
-      </select>
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow" data-pt="ENGENHARIA • ENERGIA • GESTÃO • RESULTADOS" data-en="ENGINEERING • ENERGY • MANAGEMENT • RESULTS">ENGENHARIA • ENERGIA • GESTÃO • RESULTADOS</div>
+    <h1>Cicero Pierry<br><span>Bezerra dos Santos, MSc</span></h1>
+    <p class="hero-lead" data-pt="Engenheiro Eletricista, Economista e profissional de gestão com mais de 18 anos de experiência no setor elétrico, conectando engenharia, operação, contratos, custos e estratégia para transformar desafios em resultados." data-en="Electrical Engineer, Economist and management professional with more than 18 years of experience in the power sector, connecting engineering, operations, contracts, costs and strategy to turn challenges into results.">Engenheiro Eletricista, Economista e profissional de gestão com mais de 18 anos de experiência no setor elétrico, conectando engenharia, operação, contratos, custos e estratégia para transformar desafios em resultados.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="projetos.html" data-pt="Ver resultados" data-en="View results">Ver resultados</a>
+      <a class="btn secondary" href="contato.html" data-pt="Conhecer experiência" data-en="Explore experience">Conhecer experiência</a>
     </div>
-  </header>
+    <div class="hero-badges">
+      <span>CREA-RN</span><span>CREA-PB</span><span>CREA-CE</span><span data-pt="Segurança do Trabalho • 2026" data-en="Occupational Safety Engineering • 2026">Segurança do Trabalho • 2026</span>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="photo-ring"></div>
+    <img src="img/pierry9.jpg" alt="Cicero Pierry Bezerra dos Santos">
+    <div class="floating-card"><strong>18+</strong><span data-pt="anos no setor elétrico" data-en="years in the power sector">anos no setor elétrico</span></div>
+  </div>
+</section>
 
-  <main>
-    <section id="home" class="container">
-      <div class="item">
-        <h1 data-key="titulo">Bem vindo ao Meu Portifólio</h1>
-        <h2 data-key="subtitulo">Eu Sou Pierry</h2>
-        <img id="profile" src="img/pierry9.jpg" alt="Foto do Pierry">
-        <p class="item2" data-key="descricao">
-          Venha conhecer mais sobre mim, minhas formações acadêmicas, experiências e resultados alcançados
-        </p>
-        <p class="item2">
-          <a href="sobre.html" data-key="linkSaiba">Clique aqui e saiba mais</a>
-        </p>
-      </div>
-    </section>
-  </main>
+<section class="metrics">
+  <div><strong>R$ 500M+</strong><span data-pt="negociações anuais em novos contratos" data-en="annual negotiations in new contracts">negociações anuais em novos contratos</span></div>
+  <div><strong>R$ 30M+</strong><span data-pt="receitas recuperadas em contratos" data-en="revenue recovered in contracts">receitas recuperadas em contratos</span></div>
+  <div><strong>200h</strong><span data-pt="curso de Eletricista de Energias Renováveis ministrado para o Governo da Paraíba" data-en="Renewable Energy Electrician course delivered for the Government of Paraíba">curso de Eletricista de Energias Renováveis ministrado para o Governo da Paraíba</span></div>
+  <div><strong>2025/26</strong><span data-pt="resultados em adequação de custos e tributação" data-en="cost and tax adjustment results">resultados em adequação de custos e tributação</span></div>
+</section>
 
-  <footer>
-    <p data-key="rodape">&copy; Cicero Pierry, todos os direitos reservados</p>
-  </footer>
+<section class="section">
+  <div class="section-heading"><div><span class="eyebrow">2026</span><h2 data-pt="Momento atual" data-en="Current stage">Momento atual</h2></div></div>
+  <div class="feature-grid">
+    <article class="feature highlight"><span class="icon">01</span><h3 data-pt="Engenharia de Segurança do Trabalho" data-en="Occupational Safety Engineering">Engenharia de Segurança do Trabalho</h3><p data-pt="Conclusão da formação em 2026, ampliando a atuação integrada entre engenharia elétrica, gestão de riscos, conformidade e segurança operacional." data-en="Completion of the program in 2026, expanding integrated work across electrical engineering, risk management, compliance and operational safety.">Conclusão da formação em 2026, ampliando a atuação integrada entre engenharia elétrica, gestão de riscos, conformidade e segurança operacional.</p></article>
+    <article class="feature"><span class="icon">02</span><h3 data-pt="Formação de profissionais" data-en="Professional training">Formação de profissionais</h3><p data-pt="Ministração de curso de 200 horas de Eletricista de Energias Renováveis para o Governo do Estado da Paraíba, unindo conteúdo técnico, segurança e aplicação prática." data-en="Delivery of a 200-hour Renewable Energy Electrician course for the Government of Paraíba, combining technical content, safety and practical application.">Ministração de curso de 200 horas de Eletricista de Energias Renováveis para o Governo do Estado da Paraíba, unindo conteúdo técnico, segurança e aplicação prática.</p></article>
+    <article class="feature"><span class="icon">03</span><h3 data-pt="Adequação tributária e custos" data-en="Tax and cost adjustment">Adequação tributária e custos</h3><p data-pt="Elaboração e aprovação dos custos para as correções relacionadas à CPRB/reoneração da folha na ENEL Ceará e CEMIG, com confirmação das correções pelas contratantes." data-en="Preparation and approval of cost structures for CPRB/payroll re-oneration adjustments at ENEL Ceará and CEMIG, with confirmation of the corrections by the contracting companies.">Elaboração e aprovação dos custos para as correções relacionadas à CPRB/reoneração da folha na ENEL Ceará e CEMIG, com confirmação das correções pelas contratantes.</p></article>
+  </div>
+</section>
 
-  <!-- 🔽 Script de troca de idioma -->
-  <script>
-    const traducoes = {
-      pt: {
-        menuHome: "Home",
-        menuSobre: "Sobre",
-        menuExp: "Experiências",
-        menuProj: "Projetos",
-        titulo: "Bem vindo ao Meu Portifólio",
-        subtitulo: "Eu Sou Pierry",
-        descricao: "Venha conhecer mais sobre mim, minhas formações acadêmicas, experiências e resultados alcançados",
-        linkSaiba: "Clique aqui e saiba mais",
-        rodape: "© Cicero Pierry, todos os direitos reservados"
-      },
-      en: {
-        menuHome: "Home",
-        menuSobre: "About",
-        menuExp: "Experience",
-        menuProj: "Projects",
-        titulo: "Welcome to My Portfolio",
-        subtitulo: "I am Pierry",
-        descricao: "Learn more about me, my academic background, professional experiences, and achievements.",
-        linkSaiba: "Click here to learn more",
-        rodape: "© Cicero Pierry, all rights reserved"
-      }
-    };
+<section class="section dark-panel">
+  <div class="split">
+    <div><span class="eyebrow">POSICIONAMENTO</span><h2 data-pt="Engenharia que entende o negócio." data-en="Engineering that understands the business.">Engenharia que entende o negócio.</h2></div>
+    <p data-pt="Minha atuação combina visão técnica e econômica para apoiar decisões de alto impacto: planejamento, contratos, operações e manutenção, produtividade, indicadores, formação de equipes, custos, pleitos, licitações e desenvolvimento de novos negócios." data-en="My work combines technical and economic perspectives to support high-impact decisions: planning, contracts, operations and maintenance, productivity, KPIs, team development, costs, claims, tenders and new business development.">Minha atuação combina visão técnica e econômica para apoiar decisões de alto impacto: planejamento, contratos, operações e manutenção, produtividade, indicadores, formação de equipes, custos, pleitos, licitações e desenvolvimento de novos negócios.</p>
+  </div>
+</section>
 
-    const select = document.getElementById("idioma");
+<section class="section">
+  <div class="section-heading"><div><span class="eyebrow">ATUAÇÃO</span><h2 data-pt="Onde posso gerar valor" data-en="Where I can create value">Onde posso gerar valor</h2></div></div>
+  <div class="cards">
+    <article><h3>⚡ Engenharia & Energia</h3><p>Subestações, proteção, automação, redes MT/AT, smart grid, manutenção e comissionamento.</p></article>
+    <article><h3>📊 Planejamento & Controle</h3><p>Custos, produtividade, indicadores, orçamento, DRE, PEC, BDI e análise de cenários.</p></article>
+    <article><h3>🤝 Contratos & Negócios</h3><p>Propostas, licitações, negociação, aditivos, revisões, pleitos e gestão de contratos.</p></article>
+    <article><h3>🛡️ Segurança & Conformidade</h3><p>Integração entre engenharia elétrica, NR-10, gestão de riscos e segurança do trabalho.</p></article>
+  </div>
+</section>
+</main>
 
-    function mudarIdioma(idioma) {
-      document.querySelectorAll("[data-key]").forEach(el => {
-        const chave = el.getAttribute("data-key");
-        if (traducoes[idioma][chave]) {
-          el.textContent = traducoes[idioma][chave];
-        }
-      });
-    }
-
-    // muda idioma ao trocar opção
-    select.addEventListener("change", e => mudarIdioma(e.target.value));
-
-    // idioma padrão: português
-    mudarIdioma("pt");
-  </script>
+<footer><div class="footer-wrap"><span>© 2026 Cicero Pierry Bezerra dos Santos, MSc</span><a href="https://www.linkedin.com/in/cicero-pierry-bezerra-dos-santos-msc-33449272/" target="_blank" rel="noopener">LinkedIn ↗</a></div></footer>
+<script src="script.js"></script>
 </body>
 </html>
